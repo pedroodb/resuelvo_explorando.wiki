@@ -1,0 +1,1 @@
+Cada estilo perteneciente a una pantalla deberá terminar con las iniciales de la pantalla. Por ejemplo un componente Welcome Screen será nombre_del_componenteWS
