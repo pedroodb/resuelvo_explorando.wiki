@@ -1,0 +1,2 @@
+Imagen con la estructura más reciente del proyecto, donde los círculos representan los root navigation y los cuadrados las pantallas.
+[Estructura actual del proyecto](https://drive.google.com/file/d/1FK1Zy5-zWu3FZgkrnnREI2LHmaN1xxnP/view?usp=sharing)
